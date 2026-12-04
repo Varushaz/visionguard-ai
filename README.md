@@ -89,3 +89,23 @@ VISIONGUARD AI is an experimental engineering project. It is intended for educat
 
 **Developed by Varush Azad**  
 ECE · Artificial Intelligence · Robotics
+
+---
+
+## Technical Documentation
+
+Explore the technical design and development documentation:
+
+| Document | Description |
+|---|---|
+| [System Architecture](docs/system-architecture.md) | System design and architecture |
+| [Working Principle](docs/working-principle.md) | Proposed system workflow |
+| [Testing & Validation](docs/testing-and-validation.md) | Testing strategy and evaluation |
+| [Model Documentation](models/README.md) | AI model exploration |
+| [Project Assets](assets/README.md) | Visual resources and project assets |
+| [Documentation Index](docs/README.md) | Complete documentation guide |
+
+---
+
+**VISIONGUARD AI**  
+*Detect · Analyse · Understand*
