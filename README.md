@@ -1,7 +1,5 @@
 
-![VISIONGUARD AI Project Banner](https://raw.githubusercontent.com/Varushaz/visionguard-ai/main/assets/FAEB97CD-0B52-4419-AED6-3AB817E16A8F.png)
-
-
+![VISIONGUARD AI Project Banner](https://raw.githubusercontent.com/Varushaz/visionguard-ai/main/assets/FAEB97CD-0B52-4419-AED6-3AB817F16A8F.png)
 
 # VISIONGUARD AI
 ### Intelligent Visual Perception · Computer Vision · Artificial Intelligence
