@@ -104,6 +104,8 @@ Explore the technical design and development documentation:
 | [Model Documentation](models/README.md) | AI model exploration |
 | [Project Assets](assets/README.md) | Visual resources and project assets |
 | [Documentation Index](docs/README.md) | Complete documentation guide |
+| [Development Roadmap](docs/development-roadmap.md) | Planned development phases |
+| [Limitations and Safety](docs/limitations-and-safety.md) | Technical limitations and responsible use |
 
 ---
 
