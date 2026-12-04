@@ -3,25 +3,33 @@
 
 Welcome to the technical documentation of VISIONGUARD AI.
 
-This section describes the proposed architecture, working process, and validation strategy.
+This section documents the proposed architecture, system workflow, development roadmap, testing strategy, and responsible-development principles.
 
-## Documentation
+## Technical Documentation
 
 | Document | Description |
 |---|---|
 | [System Architecture](system-architecture.md) | Overall system design and modules |
 | [Working Principle](working-principle.md) | Proposed processing workflow |
-| [Testing and Validation](testing-and-validation.md) | Planned testing and evaluation approach |
+| [Testing and Validation](testing-and-validation.md) | Testing strategy and evaluation |
+| [Development Roadmap](development-roadmap.md) | Planned development phases |
+| [Limitations and Safety](limitations-and-safety.md) | Technical limitations and responsible use |
 
-## Project Documentation Goals
+## Documentation Goals
 
 - Explain the system design.
-- Document technical decisions.
-- Maintain a clear development record.
+- Document engineering decisions.
+- Maintain a structured development record.
 - Record testing outcomes after implementation.
+- Track future improvements.
 
 ## Development Status
 
 Documentation foundation established.
 
-Implementation and validation remain pending.
+Software implementation, testing, and validation remain pending.
+
+---
+
+**VISIONGUARD AI**
+*Detect · Analyse · Understand*
