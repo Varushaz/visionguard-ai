@@ -1,4 +1,8 @@
 
+<div align="center">
+  <img src="assets/FAEB97CD-0B52-4419-AED6-3AB817E16A8F.png" width="100%" alt="VISIONGUARD AI Project Banner">
+</div>
+
 # VISIONGUARD AI
 ### Intelligent Visual Perception · Computer Vision · Artificial Intelligence
 
